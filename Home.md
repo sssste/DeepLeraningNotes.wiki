@@ -2,3 +2,7 @@
 这里记录了平时阅读论文的笔记，有时候不是完全属于论文的内容，可能有其他的拓展
 
 ### 祝您阅读愉快^ ^
+
+## Image Caption图片标注生成
+[Show And Tell模型以及一些文本的评估标准](https://github.com/sssste/DeepLeraningNotes/wiki/Show-And-Tell%E6%A8%A1%E5%9E%8B%E4%BB%A5%E5%8F%8A%E4%B8%80%E4%BA%9B%E6%96%87%E6%9C%AC%E7%9A%84%E8%AF%84%E4%BC%B0%E6%A0%87%E5%87%86)  
+[SCA-CNN阅读以及Tensorflow使用中碰到的一些问题](https://github.com/sssste/DeepLeraningNotes/wiki/SCA-CNN%E9%98%85%E8%AF%BB%E4%BB%A5%E5%8F%8ATensorflow%E4%BD%BF%E7%94%A8%E4%B8%AD%E7%A2%B0%E5%88%B0%E7%9A%84%E4%B8%80%E4%BA%9B%E9%97%AE%E9%A2%98)
