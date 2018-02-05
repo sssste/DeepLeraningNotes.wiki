@@ -9,7 +9,7 @@
 
   
 ## Text-Image Generate 由文本生成图片
-[StackGAN论文笔记](https://github.com/sssste/DeepLeraningNotes/wiki/StackGAN%E8%AE%BA%E6%96%87%E7%AC%94%E8%AE%B0)
+[StackGAN论文笔记](https://github.com/sssste/DeepLeraningNotes/wiki/StackGAN%E8%AE%BA%E6%96%87%E7%AC%94%E8%AE%B0)  
 [Improved Techniques for Training GANs阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Improved-Techniques-for-Training-GANs%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)
 
 ## Math 数学方法
