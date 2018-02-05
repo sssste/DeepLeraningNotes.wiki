@@ -4,15 +4,15 @@
 ### 祝您阅读愉快^ ^
 
 ## Image Caption图片标注生成
-[Show And Tell模型以及一些文本的评估标准](https://github.com/sssste/DeepLeraningNotes/wiki/Show-And-Tell%E6%A8%A1%E5%9E%8B%E4%BB%A5%E5%8F%8A%E4%B8%80%E4%BA%9B%E6%96%87%E6%9C%AC%E7%9A%84%E8%AF%84%E4%BC%B0%E6%A0%87%E5%87%86)  
-[SCA-CNN阅读以及Tensorflow使用中碰到的一些问题](https://github.com/sssste/DeepLeraningNotes/wiki/SCA-CNN%E9%98%85%E8%AF%BB%E4%BB%A5%E5%8F%8ATensorflow%E4%BD%BF%E7%94%A8%E4%B8%AD%E7%A2%B0%E5%88%B0%E7%9A%84%E4%B8%80%E4%BA%9B%E9%97%AE%E9%A2%98)
+- [Show And Tell模型以及一些文本的评估标准](https://github.com/sssste/DeepLeraningNotes/wiki/Show-And-Tell%E6%A8%A1%E5%9E%8B%E4%BB%A5%E5%8F%8A%E4%B8%80%E4%BA%9B%E6%96%87%E6%9C%AC%E7%9A%84%E8%AF%84%E4%BC%B0%E6%A0%87%E5%87%86)  
+- [SCA-CNN阅读以及Tensorflow使用中碰到的一些问题](https://github.com/sssste/DeepLeraningNotes/wiki/SCA-CNN%E9%98%85%E8%AF%BB%E4%BB%A5%E5%8F%8ATensorflow%E4%BD%BF%E7%94%A8%E4%B8%AD%E7%A2%B0%E5%88%B0%E7%9A%84%E4%B8%80%E4%BA%9B%E9%97%AE%E9%A2%98)
 
   
 ## Text-Image Generate 由文本生成图片
-[StackGAN论文笔记](https://github.com/sssste/DeepLeraningNotes/wiki/StackGAN%E8%AE%BA%E6%96%87%E7%AC%94%E8%AE%B0)  
-[Improved Techniques for Training GANs阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Improved-Techniques-for-Training-GANs%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)  
-[Plug & Play Generative Networks: Conditional Iterative Generation of Images in Latent Space 阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Plug-&-Play-Generative-Networks:-Conditional-Iterative-Generation-of-Images-in-Latent-Space-%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)
+- [StackGAN论文笔记](https://github.com/sssste/DeepLeraningNotes/wiki/StackGAN%E8%AE%BA%E6%96%87%E7%AC%94%E8%AE%B0)  
+- [Improved Techniques for Training GANs阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Improved-Techniques-for-Training-GANs%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)  
+- [Plug & Play Generative Networks: Conditional Iterative Generation of Images in Latent Space 阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Plug-&-Play-Generative-Networks:-Conditional-Iterative-Generation-of-Images-in-Latent-Space-%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)
 
 ## Math 数学方法
-[变分贝叶斯方法](https://github.com/sssste/DeepLeraningNotes/wiki/%E5%8F%98%E5%88%86%E8%B4%9D%E5%8F%B6%E6%96%AF%E6%96%B9%E6%B3%95)  
-[马尔可夫 蒙特卡洛（MCMC）与MH算法](https://github.com/sssste/DeepLeraningNotes/wiki/%E9%A9%AC%E5%B0%94%E5%8F%AF%E5%A4%AB-%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B%EF%BC%88MCMC%EF%BC%89%E4%B8%8EMH%E7%AE%97%E6%B3%95)
+- [变分贝叶斯方法](https://github.com/sssste/DeepLeraningNotes/wiki/%E5%8F%98%E5%88%86%E8%B4%9D%E5%8F%B6%E6%96%AF%E6%96%B9%E6%B3%95)  
+- [马尔可夫 蒙特卡洛（MCMC）与MH算法](https://github.com/sssste/DeepLeraningNotes/wiki/%E9%A9%AC%E5%B0%94%E5%8F%AF%E5%A4%AB-%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B%EF%BC%88MCMC%EF%BC%89%E4%B8%8EMH%E7%AE%97%E6%B3%95)
