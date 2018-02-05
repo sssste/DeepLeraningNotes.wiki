@@ -8,7 +8,7 @@
 [SCA-CNN阅读以及Tensorflow使用中碰到的一些问题](https://github.com/sssste/DeepLeraningNotes/wiki/SCA-CNN%E9%98%85%E8%AF%BB%E4%BB%A5%E5%8F%8ATensorflow%E4%BD%BF%E7%94%A8%E4%B8%AD%E7%A2%B0%E5%88%B0%E7%9A%84%E4%B8%80%E4%BA%9B%E9%97%AE%E9%A2%98)
 
   
-## Image Generate图片生成
+## Text-Image Generate 由文本生成图片
 [StackGAN论文笔记](https://github.com/sssste/DeepLeraningNotes/wiki/StackGAN%E8%AE%BA%E6%96%87%E7%AC%94%E8%AE%B0)
 
 ## Math 数学方法
