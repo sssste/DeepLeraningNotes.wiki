@@ -4,19 +4,19 @@
 
 ![](https://github.com/sssste/DeepLeraningNotes/blob/master/4.png)
 
-```
-1.整体上使用的还是CNN encoder-RNN decoder的结构
+- 整体上使用的还是CNN encoder-RNN decoder的结构
 
-2.处理部分主要是在CNN添加多种attention。
+- 处理部分主要是在CNN添加多种attention。
 
-3.亮点在于Channel-wise attention，实现是对CNN网络第i层的输入Vl ，对其每个channel，也就是fliter,作了一个mean_pooling的操作，得到了每个channel的权值，然后通过一个全连接层和softmax得到了权值。再与输入Vl 作外积。（beta便是attention值）
+- 亮点在于Channel-wise attention，实现是对CNN网络第i层的输入Vl ，对其每个channel，也就是fliter,作了一个mean_pooling的操作，得到了每个channel的权值，然后通过一个全连接层和softmax得到了权值。再与输入Vl 作外积。（beta便是attention值）
 
-4.Spatial attention也是类似，实现方法是:假如Vl  为height*width*channel,通过flatten把其展成(height*width)个cahnnel维的矢量，再通过全连接层得到attention的权值(alpha便是antettion值）
+>![](https://github.com/sssste/DeepLeraningNotes/blob/master/5.png)
+- Spatial attention也是类似，实现方法是:  
+假如Vl  为height*width*channel,通过flatten把其展成(height*width)个cahnnel维的矢量，再通过全连接层得到attention的权值(alpha便是antettion值）  
+>![](https://github.com/sssste/DeepLeraningNotes/blob/master/6.png)
+- 文章还通过实现作了对比，发现先做channel-wise attention再做Spatial attention 效果比，先做Spatial attention再做channel-wise attention效果要好。
 
-5.文章还通过实现作了对比，发现先做channel-wise attention再做Spatial attention 效果比，先做Spatial attention再做channel-wise attention效果要好。
-
-6.图像特征在输入RNN的时候，用的是作了c-s attention处理的CNN的最后一层feature作为输入
-```
+- 图像特征在输入RNN的时候，用的是作了c-s attention处理的CNN的最后一层feature作为输入
 
 ## 相关的一些Tensorflow使用方法
 
