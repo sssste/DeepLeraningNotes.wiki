@@ -10,3 +10,6 @@
   
 ## Image Generate图片生成
 [StackGAN论文笔记](https://github.com/sssste/DeepLeraningNotes/wiki/StackGAN%E8%AE%BA%E6%96%87%E7%AC%94%E8%AE%B0)
+
+## Math 数学方法
+[变分贝叶斯方法](https://github.com/sssste/DeepLeraningNotes/wiki/%E5%8F%98%E5%88%86%E8%B4%9D%E5%8F%B6%E6%96%AF%E6%96%B9%E6%B3%95)
