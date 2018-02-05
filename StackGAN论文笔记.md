@@ -80,3 +80,9 @@ v是图片，t是文本，y是分类标签，意思就是学习映射函数fv和
 ### 细粒度的数据集
 
 >Caltech-UCSD Birds dataset (CUB)
+
+
+## 复现时候碰到的问题
+1. 某一正态分布与标准正态分布KL散度化简结果如下  
+![](https://www.zhihu.com/equation?tex=KL%28%5Cmu_1%2C%5Csigma_1%29%3D-log%5Csigma_1%2B%5Cfrac%7B%5Csigma_1%5E2%2B%5Cmu_1%5E2%7D%7B2%7D-%5Cfrac%7B1%7D%7B2%7D)
+2. 作者的实现代码中CA网络不是直接学习方差，而是学习方差的对数
