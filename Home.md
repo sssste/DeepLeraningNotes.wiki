@@ -15,6 +15,5 @@
 
 ## Math 数学方法
 - [变分贝叶斯方法](https://github.com/sssste/DeepLeraningNotes/wiki/%E5%8F%98%E5%88%86%E8%B4%9D%E5%8F%B6%E6%96%AF%E6%96%B9%E6%B3%95)  
-- [马尔可夫 蒙特卡洛（MCMC）与MH算法](https://github.com/sssste/DeepLeraningNotes/wiki/%E9%A9%AC%E5%B0%94%E5%8F%AF%E5%A4%AB-
-%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B%EF%BC%88MCMC%EF%BC%89%E4%B8%8EMH%E7%AE%97%E6%B3%95)  
+- [马尔可夫 蒙特卡洛（MCMC）与MH算法](https://github.com/sssste/DeepLeraningNotes/wiki/%E9%A9%AC%E5%B0%94%E5%8F%AF%E5%A4%AB%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B%EF%BC%88MCMC%EF%BC%89%E4%B8%8EMH%E7%AE%97%E6%B3%95)  
 - [GAN目前常用的loss函数](https://github.com/sssste/DeepLeraningNotes/wiki/GAN%E7%9B%AE%E5%89%8D%E5%B8%B8%E7%94%A8%E7%9A%84loss%E5%87%BD%E6%95%B0)
