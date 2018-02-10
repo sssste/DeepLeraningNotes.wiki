@@ -12,11 +12,11 @@
 （图片来源于网络，侵删）
 
 ## modified LOSS  
-对于**生成器**，一开始Goodfellow提出的loss function是：  
+- 对于**生成器**，一开始Goodfellow提出的loss function是：  
 ![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/modify1.svg)  
-后来，改成了：  
+- 后来，改成了：  
 ![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/modify2.svg)  
-两者虽然是等价的，但是导数算法不一样，实验发现后者效果更好,但在WGAN的论文里指出其实该形式也不合理  
+- 两者虽然是等价的，但是导数算法不一样，实验发现后者效果更好,但在WGAN的论文里指出其实该形式也不合理  
 
 ***
 ## ACGAN LOSS
