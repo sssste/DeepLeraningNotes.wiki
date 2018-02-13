@@ -3,7 +3,7 @@
 
 ### 祝您阅读愉快^ ^
 
-## Image Caption图片标注生成
+## Image Caption 图片标注生成
 - [Show And Tell模型以及一些文本的评估标准](https://github.com/sssste/DeepLeraningNotes/wiki/Show-And-Tell%E6%A8%A1%E5%9E%8B%E4%BB%A5%E5%8F%8A%E4%B8%80%E4%BA%9B%E6%96%87%E6%9C%AC%E7%9A%84%E8%AF%84%E4%BC%B0%E6%A0%87%E5%87%86)  
 - [SCA-CNN阅读以及Tensorflow使用中碰到的一些问题](https://github.com/sssste/DeepLeraningNotes/wiki/SCA-CNN%E9%98%85%E8%AF%BB%E4%BB%A5%E5%8F%8ATensorflow%E4%BD%BF%E7%94%A8%E4%B8%AD%E7%A2%B0%E5%88%B0%E7%9A%84%E4%B8%80%E4%BA%9B%E9%97%AE%E9%A2%98)
 
@@ -18,3 +18,6 @@
 - [马尔可夫 蒙特卡洛（MCMC）与MH算法](https://github.com/sssste/DeepLeraningNotes/wiki/%E9%A9%AC%E5%B0%94%E5%8F%AF%E5%A4%AB-%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B%EF%BC%88MCMC%EF%BC%89%E4%B8%8EMH%E7%AE%97%E6%B3%95)  
 - [GAN目前常用的loss函数](https://github.com/sssste/DeepLeraningNotes/wiki/GAN%E7%9B%AE%E5%89%8D%E5%B8%B8%E7%94%A8%E7%9A%84loss%E5%87%BD%E6%95%B0)  
 - [KL散度、JS散度、支撑集（support)、流形(mainfold)、测度（measure)](https://github.com/sssste/DeepLeraningNotes/wiki/KL%E6%95%A3%E5%BA%A6%E3%80%81JS%E6%95%A3%E5%BA%A6%E3%80%81%E6%94%AF%E6%92%91%E9%9B%86%EF%BC%88support%29%E3%80%81%E6%B5%81%E5%BD%A2%28mainfold%29%E3%80%81%E6%B5%8B%E5%BA%A6%EF%BC%88measure%EF%BC%89)
+
+## Code 代码问题
+[TfRecord的一些坑](https://github.com/sssste/DeepLeraningNotes/wiki/TfRecord%E7%9A%84%E4%B8%80%E4%BA%9B%E5%9D%91)
