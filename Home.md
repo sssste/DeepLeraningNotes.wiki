@@ -20,4 +20,4 @@
 - [KL散度、JS散度、支撑集（support)、流形(mainfold)、测度（measure)](https://github.com/sssste/DeepLeraningNotes/wiki/KL%E6%95%A3%E5%BA%A6%E3%80%81JS%E6%95%A3%E5%BA%A6%E3%80%81%E6%94%AF%E6%92%91%E9%9B%86%EF%BC%88support%29%E3%80%81%E6%B5%81%E5%BD%A2%28mainfold%29%E3%80%81%E6%B5%8B%E5%BA%A6%EF%BC%88measure%EF%BC%89)
 
 ## Code 代码问题
-[TfRecord的一些坑](https://github.com/sssste/DeepLeraningNotes/wiki/TfRecord%E7%9A%84%E4%B8%80%E4%BA%9B%E5%9D%91)
+- [TfRecord的一些坑](https://github.com/sssste/DeepLeraningNotes/wiki/TfRecord%E7%9A%84%E4%B8%80%E4%BA%9B%E5%9D%91)
