@@ -1,3 +1,5 @@
+[一篇写的很好的博文](http://blog.csdn.net/u010223750/article/details/70482498)
+
 ## TfRecord有三种数据类型：  
 - Int64List
 - FloatList
