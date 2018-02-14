@@ -5,8 +5,8 @@
 - FloatList
 - BytesList
 
-前两种类型处理的是**标量**，也就是一维列表。放入的数据类型是ndarray。
-如果要放入张量，必须把张量flatten以后存入。这时候就可以用另外一个Int64List去存储一个"shape"的list,用于复原数据形状。
+这处理的是**标量**，也就是**一维列表**（所以要注意Feature构造函数里形参value一定要赋值成一维列表list）。放入的数据类型是ndarray。
+由于序列化以后只能存储一维数据，所以如果要放入张量，必须把张量flatten以后存入（图片tobytes以后也是一维的）。如果形状是不固定的，这时候就可以用另外一个Int64List去存储一个"shape"的list,用于复原数据形状。
 
 
 ## 写入TFRecord例子  
