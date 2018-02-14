@@ -1,12 +1,15 @@
-**Esitmator**一般是用于定义模型的结构，损失函数，Optimizer之类的数据结构，其定义只需要一个个按照构造函数内的参数完成即可。
+## Estimator
+>**Esitmator**一般是用于定义模型的结构，损失函数，Optimizer之类的数据结构，它已经帮用户实现了许多功能，比如：自动保存模型参数Checkpoint;只需要输入优化器，不需要自己再去定义train_op之类的东西，就能根据优化器去自动作梯度下降，非常方便。其定义只需要一个个按照构造函数内的参数传入即可。主要要实现的东西其实就是一个model_fn，用来定义模型的结构（怎么去处理张量）。    
 
-- Estimator的模型和输入是分离的，要实现数据的提取，需要先定义一个train_input_fn()函数来处理输入数据。  
+**Estimator怎么与输入数据的函数交互一开始容易混乱：**
+- Estimator的模型和输入是分离的，要实现数据的提取，需要先定义一个train_input_fn()函数来处理输入数据。 
+- 这个train_input_fn（不带括号）会作为Estimator.train(),Estimator.evaluate(),Estimator.predict()的参数传入，剩下的什么优化，predict之类的过程，Estimator会根据model_fn的具体结构去给出结果，根据train_input_fn提供各种batch的数据。  
 
 
 ## train_input_fn的输出参数和model_fn的输入参数
 **这里，根据Estimator的类型，是会决定model_fn的输入参数，也就是说Estimator决定了:train_input_fn的输出种类=model_fn的输入种类，并且一一对应。（当然名字是可以改的，甚至意义也可以根据自己需要去定义）对于具体的Estimator的定义要求可以参考文档**  
 
-举个栗子,目前基本上用到的Estimator有最基本的**tf.estimator**以及用于GAN模型的**tfgan.estimator.GANEstimator**两种：  
+举个栗子,目前基本上用到的Estimator有最基本的**tf.estimator**以及用于GAN模型的**GANEstimator**两种：  
 ### tf.estimator的model_fn  
 模型的定义格式如下：
 ```python
@@ -18,6 +21,7 @@
 ```
 
 - 其中**features**和**labels**要求为**train_input_fn的输出**（顺序不能颠倒）
+- labels会影响计算loss，所以要输入什么奇奇怪怪的东西可以放进feature中（比如图片，序列，字符串...)
 - mode会根据estimator调用的train,eval,predict各个方法时自动送入，这个estimator在调用这个函数的时候会自己传入，用来表征当前模型的状态(train,eval,or predict)
 - params是声明Estimator对象的时候传入的一个参数
 ```
@@ -28,3 +32,8 @@ classifier = tf.estimator.Estimator(
     })
 ```
 它是一个dict，有需要的时候可以用，可以保存一些模型参数或者配置信息之类的东西，看需要存储。
+
+### GANEstimator的model_fn
+   由于GAN的结构比较特别，分成生成器和判别器。所以它的model_fn也分成了两种：**generator_fn**和**discriminator_fn**  
+- estimator要求train_input_fn的返回值有两个：**input_data**,**real_data**（顺序不能颠倒，官方文档中命名为noise,images，我认为不够泛化，这里input_data可以用一个**list**或者**dict**存放各种想要的输入，比如noise,condition之类的东西，这个**input_data会分别传入到generator_fn和discriminator_fn**。而real_data是真实的数据（比如真实的图片），**只会传入到discriminator_fn**。
+- discriminator_fn会接受real_data或者由生成器生成的数据，这个Estimator已经作了实现，不需要再处理
