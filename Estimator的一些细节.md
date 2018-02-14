@@ -37,7 +37,12 @@ classifier = tf.estimator.Estimator(
    由于GAN的结构比较特别，分成生成器和判别器。所以它的model_fn也分成了两种：**generator_fn**和**discriminator_fn**  
 - estimator要求train_input_fn的返回值有两个：**input_data**,**real_data**（顺序不能颠倒，官方文档中命名为noise,images，我认为不够泛化，这里input_data可以用一个**list**或者**dict**存放各种想要的输入，比如noise,condition之类的东西，这个**input_data会分别传入到generator_fn和discriminator_fn**。而real_data是真实的数据（比如真实的图片），**只会传入到discriminator_fn**。
 - discriminator_fn会接受real_data或者由生成器生成的数据，这个Estimator已经作了实现，不需要再处理
+两个model_fn的定义
+```python
+generator_fn（input_data,mode)
+discriminator_fn（real_data,input_data,mode)
+其中mode不是必须，如果有mode这个参数，Estimator会检测到，并自动传入训练状态tf.estimator.ModeKeys，用于判断当前训练状态。
+```
 
-
-###其他
+### 其他  
 在train_input_fn能配合dataset API,tfrecord提高数据的读取速度，十分的方便
