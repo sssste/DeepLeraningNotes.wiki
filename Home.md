@@ -21,4 +21,4 @@
 
 ## Code 代码问题
 - [TfRecord的一些坑](https://github.com/sssste/DeepLeraningNotes/wiki/TfRecord%E7%9A%84%E4%B8%80%E4%BA%9B%E5%9D%91)  
-[Estimator的一些细节](https://github.com/sssste/DeepLeraningNotes/wiki/Estimator%E7%9A%84%E4%B8%80%E4%BA%9B%E7%BB%86%E8%8A%82)
+- [Estimator的一些细节](https://github.com/sssste/DeepLeraningNotes/wiki/Estimator%E7%9A%84%E4%B8%80%E4%BA%9B%E7%BB%86%E8%8A%82)
