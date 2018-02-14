@@ -41,7 +41,9 @@ classifier = tf.estimator.Estimator(
 ```python
 generator_fn（input_data,mode)
 discriminator_fn（real_data,input_data,mode)
-其中mode不是必须，如果有mode这个参数，Estimator会检测到，并自动传入训练状态tf.estimator.ModeKeys，用于判断当前训练状态。
+
+其中mode不是必须，如果有mode这个参数，Estimator会检测到，
+并自动传入训练状态tf.estimator.ModeKeys，用于判断当前训练状态。
 ```
 
 ### 其他  
