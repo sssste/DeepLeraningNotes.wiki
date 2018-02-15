@@ -47,4 +47,7 @@ discriminator_fn（real_data,input_data,mode)
 ```
 
 ### 其他  
-在train_input_fn能配合dataset API,tfrecord提高数据的读取速度，十分的方便
+- 在train_input_fn能配合dataset API,tfrecord提高数据的读取速度，十分的方便
+- dataset各种方法的使用顺序会影响结果，常见的有：
+1. 先batch后shuffle，每个batch里面的元素位置不会发生变化;而先shuffle再batch，每个batch里的元素都是随机位置
+2. repeat的实现事实上是初始化dataset，所以在内存上不会存储这么多倍的数据集。在shuffle后repeat，在每个repeate里都会重新shuffle,如果传入固定seed,则每个repeat里shuffle的结果都是一样的。
