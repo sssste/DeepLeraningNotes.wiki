@@ -22,4 +22,4 @@
 ## Code 代码问题
 - [TfRecord的一些坑](https://github.com/sssste/DeepLeraningNotes/wiki/TfRecord%E7%9A%84%E4%B8%80%E4%BA%9B%E5%9D%91)  
 - [Estimator的一些细节](https://github.com/sssste/DeepLeraningNotes/wiki/Estimator%E7%9A%84%E4%B8%80%E4%BA%9B%E7%BB%86%E8%8A%82)  
-[从TFGAN的LOSS引申开来，阅读源码后的一些理解](https://github.com/sssste/DeepLeraningNotes/wiki/%E4%BB%8ETFGAN%E7%9A%84LOSS%E5%BC%95%E7%94%B3%E5%BC%80%E6%9D%A5%EF%BC%8C%E9%98%85%E8%AF%BB%E6%BA%90%E7%A0%81%E5%90%8E%E7%9A%84%E4%B8%80%E4%BA%9B%E7%90%86%E8%A7%A3)  
+- [从TFGAN的LOSS引申开来，阅读源码后的一些理解](https://github.com/sssste/DeepLeraningNotes/wiki/%E4%BB%8ETFGAN%E7%9A%84LOSS%E5%BC%95%E7%94%B3%E5%BC%80%E6%9D%A5%EF%BC%8C%E9%98%85%E8%AF%BB%E6%BA%90%E7%A0%81%E5%90%8E%E7%9A%84%E4%B8%80%E4%BA%9B%E7%90%86%E8%A7%A3)  
