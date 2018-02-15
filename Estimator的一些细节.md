@@ -45,6 +45,15 @@ discriminator_fn（real_data,input_data,mode)
 其中mode不是必须，如果有mode这个参数，Estimator会检测到，
 并自动传入训练状态tf.estimator.ModeKeys，用于判断当前训练状态。
 ```
+## Estimator的RunCofig
+Estimator还有一个**config**的参数，这个东西很有用，用来确定Estimator的一些参数，比如：每过多少个epoch保存一个checkpoint，系统系最多保存多少个checkpoint，模型保存地址等等。其传入的是一个**tf.contrib.learn.RunConfig类**,其中常用到的参数是（其中step的意思指的是一个batch的数据，也就是一次梯度下降）：
+- save_checkpoints_steps：每多少steps保存一次模型的参数
+- save_checkpoints_secs：每多少分钟保存一次模型的参数（不能和上面的参数同时存在)
+- keep_checkpoint_max：在硬盘内最多保存多少个checkpoint。超过了会自动替换掉最老的checkpoint
+- save_summary_steps:每多少steps保存一次summary,就是Loss，accuracy之类的信息
+- gpu_memory_fraction:控制能使用多少GPU显存，0~1之间，默认是1
+- model_dir：模型保存的位置，一个目录
+
 
 ### 其他  
 - 在train_input_fn能配合dataset API,tfrecord提高数据的读取速度，十分的方便
