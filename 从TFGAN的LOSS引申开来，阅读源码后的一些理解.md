@@ -3,7 +3,7 @@
 
 最基本的实现很简单，按如下定义：
 ```
-def your_loss(gan_model, add_summaries=False):
+def your_loss(gan_model, *kargs):
     loss=.....
     return loss
 ```
@@ -135,3 +135,10 @@ def _args_to_gan_model(loss_fn):
   new_loss_fn.__module__ = loss_fn.__module__
   return new_loss_fn
 ```
+### 结论
+- 可以自己声明一个loss,传入参数可以自己设定，但是要经过_arg_to_gan_model包装后才能传入estimator
+- 对于自己声明的loss,其参数分为两种，就是Python一样，便是无初值和有初值的参数，对于无初值的参数，如果参数名和上面提到的GANModel的namedtuple里面的参数重名的话，会自动帮你把GANModel里该参数的值传入，无需自己输入。
+- 不能有模糊参数，即有初值和无初值的参数不能存在同名项
+- 额外的参数可以通过**kwargs传入到loss function中
+- 这个结论可以推广到tensorflow很多实现中，用来理解某些规定的函数需要怎么去定义
+- (实际上实现loss最简单的方法还是一开始那种）但是如果想要利用用上tensorflow已经定义好的loss去定义自己的loss,上文提到的内容能给修改提供便利
