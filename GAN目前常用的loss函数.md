@@ -12,7 +12,7 @@
 （图片来源于网络，侵删）
 
 ## modified LOSS  
-- 对于**生成器**，一开始Goodfellow提出的loss function是：  
+- 对于**生成器**，一开始Goodfellow提出的loss function是（D(X)=1表示判断为真实数据）：  
 ![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/modify1.svg)  
 - 后来，改成了：  
 ![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/modify2.svg)  
