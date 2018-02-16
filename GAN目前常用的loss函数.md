@@ -16,7 +16,7 @@
 ![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/modify1.svg)  
 - 后来，改成了：  
 ![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/modify2.svg)  
-- 两者虽然是等价的，但是转换为距离度量结果不一样，具体可参考WGAN的分析，实验发现后者效果更好,但在WGAN的论文里指出其实该形式也不合理  
+- 两者虽然在目标上是一致的，但是转换为距离度量结果不一样，具体可参考WGAN的分析，实验发现后者效果更好,但在WGAN的论文里指出其实该形式也不合理  
 
 ***
 ## ACGAN LOSS
