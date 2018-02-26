@@ -37,3 +37,6 @@
     img = tf.reshape(img, [224, 224, 3])
     img = tf.cast(img, tf.float32) * (1. / 255) - 0.5
     label = tf.cast(features['label'], tf.int32)
+
+- PIL库中Image类的size和tensorflow里的shape长宽是颠倒的，在存储shape的时候要注意
+- 要可视化Image类，得先把图片张量cast到uint8，直接用float32会显示异常
