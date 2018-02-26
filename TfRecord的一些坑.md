@@ -39,4 +39,5 @@
     label = tf.cast(features['label'], tf.int32)
 
 - PIL库中Image类的size和tensorflow里的shape长宽是颠倒的，在存储shape的时候要注意
+- 归一化前要把类型cast到float,否则会计算错误
 - 要可视化Image类，得先把图片张量cast到uint8，直接用float32会显示异常
