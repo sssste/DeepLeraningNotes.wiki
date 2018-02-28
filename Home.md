@@ -24,3 +24,6 @@
 - [Estimator的一些细节](https://github.com/sssste/DeepLeraningNotes/wiki/Estimator%E7%9A%84%E4%B8%80%E4%BA%9B%E7%BB%86%E8%8A%82)  
 - [从TFGAN的LOSS引申开来，阅读源码后的一些理解](https://github.com/sssste/DeepLeraningNotes/wiki/%E4%BB%8ETFGAN%E7%9A%84LOSS%E5%BC%95%E7%94%B3%E5%BC%80%E6%9D%A5%EF%BC%8C%E9%98%85%E8%AF%BB%E6%BA%90%E7%A0%81%E5%90%8E%E7%9A%84%E4%B8%80%E4%BA%9B%E7%90%86%E8%A7%A3)  
 - [StackGAN复现中的一些细节](https://github.com/sssste/DeepLeraningNotes/wiki/StackGAN%E5%A4%8D%E7%8E%B0%E4%B8%AD%E7%9A%84%E4%B8%80%E4%BA%9B%E7%BB%86%E8%8A%82)
+
+## Others 其它
+- [DCGAN，将CNN应用于GAN中的成功例子](https://github.com/sssste/DeepLeraningNotes/wiki/DCGAN%EF%BC%8C%E5%B0%86CNN%E5%BA%94%E7%94%A8%E4%BA%8EGAN%E4%B8%AD%E7%9A%84%E6%88%90%E5%8A%9F%E4%BE%8B%E5%AD%90)  
