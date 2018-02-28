@@ -25,4 +25,19 @@
    ```
 
 - **继承torch.nn.Module来定义模型**
+   通过继承该类并重写forward方法即可,不需要写反向传播
+   ```python
+   class Net(nn.Module):
+   ...
+      def forward(self,input):
+      ...
+   ...
+   net=Net()
+   #使用GPU，直接对Module调用cuda()方法即可使里面原定义好的参数放入GPU,(但调用后，对类内方法新创建的参数并不会自动放入GPU）
+   net=net.cuda()
+
+   #模型变成GPU以后，输入数据也要调用cuda方法
+   net.forward(data.cuda())
+   ```
+
    
