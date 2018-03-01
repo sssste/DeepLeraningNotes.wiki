@@ -12,6 +12,17 @@
    x.grad  #可以得到梯度值
    ```
 
+- 使用torch.nn包来加速模型建立
+  ```python
+  #例子
+  #nn里分为两种类型Module(直接在nn里),functional。两者的差别就是该层需不需要参数  
+  #比如卷积层，声明需要定义一些参数：nn.Conv2d(1, 6, 5)(inputTensor)需要声明类后要通过__call__方式调用  
+  #而functional对于无参数的网络结构则更方便，比如  
+  x = nn.functional.relu(inputTensor)
+  #一般functional也有Module的实现，比如  
+  x = nn.Relu()(inputTersor)
+  ```
+  **注意：torch.nn的输入一定是要带batch维度的，所以就算只有一条数据，也要在最前面补上一个值为1的维度：data.unsqueeze(0)**  
 - **使用GPU**  
   如果单独对某些Variable或者Tensor存入GPU中，只需对其执行cuda()方法即可。(Variable和Tensor都右cuda()方法，先把Tensor放入GPU再用Variable包装，和先把Tensor放入Variable都能得到同样的结果) 
    ```python
@@ -37,7 +48,11 @@
    net=net.cuda()
 
    #模型变成GPU以后，输入数据也要调用cuda方法
-   net.forward(data.cuda())
+   out = net.forward(data.cuda())
+
+   #一开始要对模型参数的梯度缓存归零
+   net.zero_grad() 
+   out.backward(...)
    ```
 
    
