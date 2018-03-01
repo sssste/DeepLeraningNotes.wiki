@@ -1,5 +1,7 @@
 # PyTorch文档阅读笔记
 
+试用了一下PyTorch，发现PyTorch不但上手快，而且用着灵活，写起来也非常有条理，易读性非常好！
+
 ### 一些细节点
 - **使用Variable包装Tensor,Variable其实只是一个装Tensor的容器，可用于自动求导**
    ```python
@@ -57,6 +59,27 @@
    loss = loss_fn(out,target)
    loss.backward(...)
    ```
+
+- **权值的初始化**
+  直接调用nn里的模块不会自动初始化，需要手动处理
+  ```python
+  #对某个模块初始化,比如卷积层
+  self.conv1 = nn.Conv2d(3, 64, kernel_size=7, stride=2, padding=3)
+  nn.init.xavier_uniform(self.conv1.weight)
+  nn.init.constant(self.conv1.bias, 0.1)
+
+  #一般定义模块的时候，可以统一对里面的各种层初始化
+  def weights_init(m):
+    classname=m.__class__.__name__
+    if classname.find('Conv') != -1:
+        nn.init.xavier_uniform(m.weight)
+        nn.init.xavier_uniform(m.bias) 
+
+  net = Net()
+  #对一个模块调用apply方法，传入的是个函数，会对该模块的所有子模块执行该函数
+  net.apply(weights_init) 
+  ```
+
 - **使用optimizer更新权值**  
   对loss进行反向传播只会在缓存里更改grad值，要更新权值还是需要optimizer去处理，用起来也很简单，比如Adam
   ```python
