@@ -41,7 +41,7 @@
         nn.BatchNorm1d(64),
         nn.ReLU(True))
       ...
-
+      #只需要重写前向传播，不需要自己写反向传播
       def forward(input):
         return self.fc(input)  
    ...
