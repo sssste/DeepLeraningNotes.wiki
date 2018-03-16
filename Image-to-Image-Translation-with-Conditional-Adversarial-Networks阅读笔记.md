@@ -1,0 +1,5 @@
+# Image-to-Image Translation with Conditional Adversarial Networks阅读笔记
+
+作者设计了一个由一副图片生成另一幅图片的通用模型，由于不是对专用任务设计的模型，所以结构比较简单，与普通的encoder-decoder模型不同的是，借鉴了U-NET的结构，在e-decoder模型的基础上增加了skip的连接，认为x和y的背景是差不多的，所以skip用于学习背景内容  
+![](https://github.com/sssste/DeepLeraningNotes/blob/master/i2i1.png)
+
