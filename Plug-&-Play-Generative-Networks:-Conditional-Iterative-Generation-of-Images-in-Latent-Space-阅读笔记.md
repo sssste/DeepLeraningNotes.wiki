@@ -3,6 +3,7 @@
 - 而p(x, y) = p(x)p(y|x)，即可以分成一个图片生成模型p(x)和一个分类识别模型p(y|x)  
 - 所以固定了yc以后，模型又可以写成  
 ![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/6-1.png)  
+- 实际上，这篇文章具体就是：训练好GAN，用预训练的分类器当作编码器对图片x提取特征h，这个h当作初始输入，然后通过MCMC不断地去修改h的值，去寻找效果更好的图片
 	
 论文提出了一个**MALA-approx**的迭代方法，是一种**MH算法**的加强版（MH算法可以看笔记的数学部分）
 其中x的更新方式为  
