@@ -3,16 +3,15 @@
 (如果对您有帮助，欢迎来打星喔！)
 ### 祝您阅读愉快^ ^
 
-## Image Caption 图片标注生成
+## Computer Vision 计算机视觉
 - [Show And Tell模型以及一些文本的评估标准](https://github.com/sssste/DeepLeraningNotes/wiki/Show-And-Tell%E6%A8%A1%E5%9E%8B%E4%BB%A5%E5%8F%8A%E4%B8%80%E4%BA%9B%E6%96%87%E6%9C%AC%E7%9A%84%E8%AF%84%E4%BC%B0%E6%A0%87%E5%87%86)  
-- [SCA-CNN阅读以及Tensorflow使用中碰到的一些问题](https://github.com/sssste/DeepLeraningNotes/wiki/SCA-CNN%E9%98%85%E8%AF%BB%E4%BB%A5%E5%8F%8ATensorflow%E4%BD%BF%E7%94%A8%E4%B8%AD%E7%A2%B0%E5%88%B0%E7%9A%84%E4%B8%80%E4%BA%9B%E9%97%AE%E9%A2%98)
-
-  
-## Text-Image Generate 由文本生成图片
+- [SCA-CNN阅读以及Tensorflow使用中碰到的一些问题](https://github.com/sssste/DeepLeraningNotes/wiki/SCA-CNN%E9%98%85%E8%AF%BB%E4%BB%A5%E5%8F%8ATensorflow%E4%BD%BF%E7%94%A8%E4%B8%AD%E7%A2%B0%E5%88%B0%E7%9A%84%E4%B8%80%E4%BA%9B%E9%97%AE%E9%A2%98)  
 - [StackGAN论文笔记](https://github.com/sssste/DeepLeraningNotes/wiki/StackGAN%E8%AE%BA%E6%96%87%E7%AC%94%E8%AE%B0)  
 - [Improved Techniques for Training GANs阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Improved-Techniques-for-Training-GANs%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)  
 - [Plug & Play Generative Networks: Conditional Iterative Generation of Images in Latent Space 阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Plug-&-Play-Generative-Networks:-Conditional-Iterative-Generation-of-Images-in-Latent-Space-%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)  
 - [Generating Images with Perceptual Similarity Metrics based on Deep Networks阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Generating-Images-with-Perceptual-Similarity-Metrics-based-on-Deep-Networks%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)  
+- [DCGAN，将CNN应用于GAN中的成功例子](https://github.com/sssste/DeepLeraningNotes/wiki/DCGAN%EF%BC%8C%E5%B0%86CNN%E5%BA%94%E7%94%A8%E4%BA%8EGAN%E4%B8%AD%E7%9A%84%E6%88%90%E5%8A%9F%E4%BE%8B%E5%AD%90)  
+- [Image to Image Translation with Conditional Adversarial Networks阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Image-to-Image-Translation-with-Conditional-Adversarial-Networks%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)  
 
 ## Math 数学方法
 - [变分贝叶斯方法](https://github.com/sssste/DeepLeraningNotes/wiki/%E5%8F%98%E5%88%86%E8%B4%9D%E5%8F%B6%E6%96%AF%E6%96%B9%E6%B3%95)  
@@ -28,6 +27,4 @@
 - [PyTorch文档阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/PyTorch%E6%96%87%E6%A1%A3%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)
 
 ## Others 其它
-- [DCGAN，将CNN应用于GAN中的成功例子](https://github.com/sssste/DeepLeraningNotes/wiki/DCGAN%EF%BC%8C%E5%B0%86CNN%E5%BA%94%E7%94%A8%E4%BA%8EGAN%E4%B8%AD%E7%9A%84%E6%88%90%E5%8A%9F%E4%BE%8B%E5%AD%90)  
-- [Image to Image Translation with Conditional Adversarial Networks阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Image-to-Image-Translation-with-Conditional-Adversarial-Networks%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)  
 - [Group Normalization](https://github.com/sssste/DeepLeraningNotes/wiki/Group-Normalization)  
