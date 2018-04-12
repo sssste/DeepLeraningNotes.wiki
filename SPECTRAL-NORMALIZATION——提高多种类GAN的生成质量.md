@@ -15,8 +15,8 @@
 - 在本文里，作者选取的度量方式为L2范数(对于矩阵来说，也叫谱范数)
 >可以证明，所有范数都满足M=1的Lipschitz限制，M又叫Lipschitz常数  
 
-对于网络中某一个层g(可以理解成一个函数g(h)，h是输入)，而根据上面的定义，神经网络中某个权重的Lipschitz常数为
-![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/SNGAN1.png)  
+对于网络中某一个层g(可以理解成一个函数g(h)，h是输入)，而根据上面的定义，神经网络中某个权重的Lipschitz常数为  
+   ![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/SNGAN1.png)  
 - 函数σ表示矩阵的谱范数，它在数值上等于该矩阵的最大奇异值
 >对于一般的线性函数g(h)=Wh，由于g(h)对h求导的结果是W，所以又等价于![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/SNGAN7.png)
 
