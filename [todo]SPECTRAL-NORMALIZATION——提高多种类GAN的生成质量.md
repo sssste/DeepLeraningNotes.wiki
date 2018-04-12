@@ -29,3 +29,6 @@
 **而谱归一化，实际上就是把每层的权重矩阵除以它的Lipschitz常数**  
 ![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/SNGAN3.png)  
 **这样会发现，整个网络中所有权重的Lipschitz常数都被限制成了1**  
+## 怎么算
+直接计算奇异值计算量很大，而论文里写出了一种非常简单的最大奇异值近似计算方法，大大减少了运算量，具体如下
+- 随机初始化一个向量ui，这个向量不能是矩阵最大奇异值的
