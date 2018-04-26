@@ -13,7 +13,7 @@
 - [Image to Image Translation with Conditional Adversarial Networks阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Image-to-Image-Translation-with-Conditional-Adversarial-Networks%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)  
 - [Real Time Single Image and Video Super Resolution Using an Efﬁcient Sub Pixel Convolutional Neural Network阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Real-Time-Single-Image-and-Video-Super-Resolution-Using-an-Ef%EF%AC%81cient-Sub-Pixel-Convolutional-Neural-Network)  
 
-## Math 数学方法
+## Math 数学
 - [变分贝叶斯方法](https://github.com/sssste/DeepLeraningNotes/wiki/%E5%8F%98%E5%88%86%E8%B4%9D%E5%8F%B6%E6%96%AF%E6%96%B9%E6%B3%95)  
 - [马尔可夫 蒙特卡洛（MCMC）与MH算法](https://github.com/sssste/DeepLeraningNotes/wiki/%E9%A9%AC%E5%B0%94%E5%8F%AF%E5%A4%AB-%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B%EF%BC%88MCMC%EF%BC%89%E4%B8%8EMH%E7%AE%97%E6%B3%95)  
 - [GAN目前常用的loss函数](https://github.com/sssste/DeepLeraningNotes/wiki/GAN%E7%9B%AE%E5%89%8D%E5%B8%B8%E7%94%A8%E7%9A%84loss%E5%87%BD%E6%95%B0)  
@@ -22,7 +22,7 @@
 [f散度，Jensen不等式](https://github.com/sssste/DeepLeraningNotes/wiki/f%E6%95%A3%E5%BA%A6%EF%BC%8CJensen%E4%B8%8D%E7%AD%89%E5%BC%8F)  
 
 
-## Code 代码问题
+## Code 代码
 - [TfRecord的一些坑](https://github.com/sssste/DeepLeraningNotes/wiki/TfRecord%E7%9A%84%E4%B8%80%E4%BA%9B%E5%9D%91)  
 - [Estimator的一些细节](https://github.com/sssste/DeepLeraningNotes/wiki/Estimator%E7%9A%84%E4%B8%80%E4%BA%9B%E7%BB%86%E8%8A%82)  
 - [从TFGAN的LOSS引申开来，阅读源码后的一些理解](https://github.com/sssste/DeepLeraningNotes/wiki/%E4%BB%8ETFGAN%E7%9A%84LOSS%E5%BC%95%E7%94%B3%E5%BC%80%E6%9D%A5%EF%BC%8C%E9%98%85%E8%AF%BB%E6%BA%90%E7%A0%81%E5%90%8E%E7%9A%84%E4%B8%80%E4%BA%9B%E7%90%86%E8%A7%A3)  
