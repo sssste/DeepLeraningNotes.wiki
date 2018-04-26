@@ -11,6 +11,7 @@
 - [Generating Images with Perceptual Similarity Metrics based on Deep Networks阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Generating-Images-with-Perceptual-Similarity-Metrics-based-on-Deep-Networks%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)  
 - [DCGAN，将CNN应用于GAN中的成功例子](https://github.com/sssste/DeepLeraningNotes/wiki/DCGAN%EF%BC%8C%E5%B0%86CNN%E5%BA%94%E7%94%A8%E4%BA%8EGAN%E4%B8%AD%E7%9A%84%E6%88%90%E5%8A%9F%E4%BE%8B%E5%AD%90)  
 - [Image to Image Translation with Conditional Adversarial Networks阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Image-to-Image-Translation-with-Conditional-Adversarial-Networks%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)  
+- [Real Time Single Image and Video Super Resolution Using an Efﬁcient Sub Pixel Convolutional Neural Network阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Real-Time-Single-Image-and-Video-Super-Resolution-Using-an-Ef%EF%AC%81cient-Sub-Pixel-Convolutional-Neural-Network)  
 
 ## Math 数学方法
 - [变分贝叶斯方法](https://github.com/sssste/DeepLeraningNotes/wiki/%E5%8F%98%E5%88%86%E8%B4%9D%E5%8F%B6%E6%96%AF%E6%96%B9%E6%B3%95)  
