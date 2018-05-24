@@ -40,5 +40,5 @@
 - [Combining markov random ﬁelds and convolutional neural networks for image synthesis](https://github.com/sssste/DeepLeraningNotes/wiki/Combining-markov-random-%EF%AC%81elds-and-convolutional-neural-networks-for-image-synthesis)  
 - [High Resolution Image Inpainting using Multi Scale Neural Patch Synthesis](https://github.com/sssste/DeepLeraningNotes/wiki/High-Resolution-Image-Inpainting-using-Multi-Scale-Neural-Patch-Synthesis)  
 - [GP GAN: Towards Realistic High Resolution Image Blending](https://github.com/sssste/DeepLeraningNotes/wiki/GP-GAN:-Towards-Realistic-High-Resolution-Image-Blending)  
-- [Generative Image Inpainting with Contextual Attention] (https://github.com/sssste/DeepLeraningNotes/wiki/Generative-Image-Inpainting-with-Contextual-Attention)  
+- [Generative Image Inpainting with Contextual Attention](https://github.com/sssste/DeepLeraningNotes/wiki/Generative-Image-Inpainting-with-Contextual-Attention)  
 - [Unpaired Image to Image Translation using Cycle Consistent Adversarial Networks](https://github.com/sssste/DeepLeraningNotes/wiki/Unpaired-Image-to-Image-Translation-using-Cycle-Consistent-Adversarial-Networks)  
