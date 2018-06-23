@@ -15,6 +15,7 @@
 
 ## Reinforcement Learning  强化学习
 - [强化学习：策略梯度](https://github.com/sssste/DeepLeraningNotes/wiki/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%EF%BC%9A%E7%AD%96%E7%95%A5%E6%A2%AF%E5%BA%A6)  
+- [强化学习：估值网络（Q-learning）](https://github.com/sssste/DeepLeraningNotes/wiki/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%EF%BC%9A%E4%BC%B0%E5%80%BC%E7%BD%91%E7%BB%9C%EF%BC%88Q-learning%EF%BC%89)  
 
 ## Math 数学
 - [变分贝叶斯方法](https://github.com/sssste/DeepLeraningNotes/wiki/%E5%8F%98%E5%88%86%E8%B4%9D%E5%8F%B6%E6%96%AF%E6%96%B9%E6%B3%95)  
