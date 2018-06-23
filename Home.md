@@ -13,6 +13,9 @@
 - [Image to Image Translation with Conditional Adversarial Networks阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Image-to-Image-Translation-with-Conditional-Adversarial-Networks%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0)  
 - [Real Time Single Image and Video Super Resolution Using an Efﬁcient Sub Pixel Convolutional Neural Network阅读笔记](https://github.com/sssste/DeepLeraningNotes/wiki/Real-Time-Single-Image-and-Video-Super-Resolution-Using-an-Ef%EF%AC%81cient-Sub-Pixel-Convolutional-Neural-Network)  
 
+## Reinforcement Learning  强化学习
+[强化学习：策略梯度](https://github.com/sssste/DeepLeraningNotes/wiki/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%EF%BC%9A%E7%AD%96%E7%95%A5%E6%A2%AF%E5%BA%A6)  
+
 ## Math 数学
 - [变分贝叶斯方法](https://github.com/sssste/DeepLeraningNotes/wiki/%E5%8F%98%E5%88%86%E8%B4%9D%E5%8F%B6%E6%96%AF%E6%96%B9%E6%B3%95)  
 - [马尔可夫 蒙特卡洛（MCMC）与MH算法](https://github.com/sssste/DeepLeraningNotes/wiki/%E9%A9%AC%E5%B0%94%E5%8F%AF%E5%A4%AB-%E8%92%99%E7%89%B9%E5%8D%A1%E6%B4%9B%EF%BC%88MCMC%EF%BC%89%E4%B8%8EMH%E7%AE%97%E6%B3%95)  
