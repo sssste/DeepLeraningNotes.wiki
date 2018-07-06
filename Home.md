@@ -37,6 +37,7 @@
 ## Others 其它
 - [Group Normalization](https://github.com/sssste/DeepLeraningNotes/wiki/Group-Normalization)  
 - [SPECTRAL NORMALIZATION——提高多种类GAN的生成质量](https://github.com/sssste/DeepLeraningNotes/wiki/SPECTRAL-NORMALIZATION%E2%80%94%E2%80%94%E6%8F%90%E9%AB%98%E5%A4%9A%E7%A7%8D%E7%B1%BBGAN%E7%9A%84%E7%94%9F%E6%88%90%E8%B4%A8%E9%87%8F)  
+- [**转**][CVPR 2018 Best Paper Taskonomy 作者解读](https://zhuanlan.zhihu.com/p/38425434)  
 
 ### Short Note 简短笔记
 - [SRGAN、LRGAN](https://github.com/sssste/DeepLeraningNotes/wiki/SRGAN%E3%80%81LRGAN) 
