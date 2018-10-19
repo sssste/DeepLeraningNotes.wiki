@@ -27,7 +27,7 @@
 - [KL散度、JS散度、支撑集（support)、流形(mainfold)、测度（measure)](https://github.com/sssste/DeepLeraningNotes/wiki/KL%E6%95%A3%E5%BA%A6%E3%80%81JS%E6%95%A3%E5%BA%A6%E3%80%81%E6%94%AF%E6%92%91%E9%9B%86%EF%BC%88support%29%E3%80%81%E6%B5%81%E5%BD%A2%28mainfold%29%E3%80%81%E6%B5%8B%E5%BA%A6%EF%BC%88measure%EF%BC%89)  
 - [向量范数、矩阵范数](https://github.com/sssste/DeepLeraningNotes/wiki/%E5%90%91%E9%87%8F%E8%8C%83%E6%95%B0%E3%80%81%E7%9F%A9%E9%98%B5%E8%8C%83%E6%95%B0)  
 - [f散度，Jensen不等式，fenchel共轭](https://github.com/sssste/DeepLeraningNotes/wiki/f%E6%95%A3%E5%BA%A6%EF%BC%8CJensen%E4%B8%8D%E7%AD%89%E5%BC%8F%EF%BC%8Cfenchel%E5%85%B1%E8%BD%AD)  
-
+- [[转]最大熵模型](https://www.jianshu.com/p/10d778068f70)  
 
 ## Code 代码
 - [TfRecord的一些坑](https://github.com/sssste/DeepLeraningNotes/wiki/TfRecord%E7%9A%84%E4%B8%80%E4%BA%9B%E5%9D%91)  
