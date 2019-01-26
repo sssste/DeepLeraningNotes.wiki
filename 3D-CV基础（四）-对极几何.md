@@ -57,5 +57,6 @@ P矩阵定义仍然如上几节一样，这里我们直接定义物体的世界�
 
 ## 例子
 ![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/3DCV4-9.png)  
+---
 ![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/3DCV4-10.png)  
 ![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/3DCV4-11.png)
