@@ -47,3 +47,15 @@ P矩阵定义仍然如上几节一样，这里我们直接定义物体的世界�
 
 - **F矩阵的自由度为7，3×3-1个齐次项-1（不满秩的约束条件）**  
 参考[这里](https://www.zhihu.com/question/270431743)  
+
+- 由于视角一的中心穿过所有射线，故epipoles e'(在视角二的投影)会出现在所有的epipolar line当中，即对所有的x，都有**e’TFx=0**，
+因此也能推出
+  >**e'TF=0**
+
+- 同理，在视角一的epipoles e也满足
+  >**Fe=0**
+
+## 例子
+![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/3DCV4-9.png)  
+![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/3DCV4-10.png)  
+![](https://github.com/sssste/DeepLeraningNotes/blob/master/pic/3DCV4-11.png)
