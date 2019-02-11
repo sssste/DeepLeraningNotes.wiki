@@ -19,7 +19,7 @@
 - [3D CV基础（三） 投影变换](https://github.com/sssste/DeepLeraningNotes/wiki/3D-CV%EF%BC%88%E4%B8%89%EF%BC%89-%E6%8A%95%E5%BD%B1%E5%8F%98%E6%8D%A2)  
 - [3D CV基础（四） 对极几何](https://github.com/sssste/DeepLeraningNotes/wiki/3D-CV%E5%9F%BA%E7%A1%80%EF%BC%88%E5%9B%9B%EF%BC%89-%E5%AF%B9%E6%9E%81%E5%87%A0%E4%BD%95)  
 - [3D CV基础（五） 参数评估](https://github.com/sssste/DeepLeraningNotes/wiki/3D-CV%E5%9F%BA%E7%A1%80%EF%BC%88%E4%BA%94%EF%BC%89-%E5%8F%82%E6%95%B0%E8%AF%84%E4%BC%B0)  
-[3D CV基础（六） 常用的图像处理](https://github.com/sssste/DeepLeraningNotes/wiki/3D-CV%E5%9F%BA%E7%A1%80%EF%BC%88%E5%85%AD%EF%BC%89-%E5%B8%B8%E7%94%A8%E7%9A%84%E5%9B%BE%E5%83%8F%E5%A4%84%E7%90%86)  
+- [3D CV基础（六） 常用的图像处理](https://github.com/sssste/DeepLeraningNotes/wiki/3D-CV%E5%9F%BA%E7%A1%80%EF%BC%88%E5%85%AD%EF%BC%89-%E5%B8%B8%E7%94%A8%E7%9A%84%E5%9B%BE%E5%83%8F%E5%A4%84%E7%90%86)  
 
 
 ## Reinforcement Learning  强化学习
