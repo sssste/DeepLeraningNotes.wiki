@@ -50,6 +50,7 @@
 - [SPECTRAL NORMALIZATION——提高多种类GAN的生成质量](https://github.com/sssste/DeepLeraningNotes/wiki/SPECTRAL-NORMALIZATION%E2%80%94%E2%80%94%E6%8F%90%E9%AB%98%E5%A4%9A%E7%A7%8D%E7%B1%BBGAN%E7%9A%84%E7%94%9F%E6%88%90%E8%B4%A8%E9%87%8F)  
 - [**转**][CVPR 2018 Best Paper Taskonomy 作者解读](https://zhuanlan.zhihu.com/p/38425434)  
 - [Kubuntu 18.04 远程桌面连接XRDP的配置](https://github.com/sssste/DeepLeraningNotes/wiki/Kubuntu-18.04-%E8%BF%9C%E7%A8%8B%E6%A1%8C%E9%9D%A2%E8%BF%9E%E6%8E%A5XRDP%E7%9A%84%E9%85%8D%E7%BD%AE)
+- [Pyside2下opencv找不到xcb库（qt.qpa.plugin:Could not load the Qt platform plugin "xcb"）](https://github.com/sssste/DeepLeraningNotes/wiki/Pyside2%E4%B8%8Bopencv%E6%89%BE%E4%B8%8D%E5%88%B0xcb%E5%BA%93%EF%BC%88qt.qpa.plugin:Could-not-load-the-Qt-platform-plugin-%22xcb%22%EF%BC%89)
 
 ### Short Note 简短笔记
 - [SRGAN、LRGAN](https://github.com/sssste/DeepLeraningNotes/wiki/SRGAN%E3%80%81LRGAN) 
