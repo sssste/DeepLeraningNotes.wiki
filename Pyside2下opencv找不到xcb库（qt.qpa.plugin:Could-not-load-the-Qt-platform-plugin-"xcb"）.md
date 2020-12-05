@@ -1,4 +1,4 @@
-这里不需要重新装pyqt  
+不需要重新装pyqt，容易引起冲突  
 修改虚拟环境下的opencv的__init__.py文件
 ```
 虚拟环境地址/lib/python3.6/site-packages/cv2/__init__.py
